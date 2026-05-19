@@ -25,7 +25,7 @@ The full analysis and visualisations are available in the notebook below:
 
 - Rolling annualised tracking error measures the stability of day-to-day benchmark replication.
 
-### Funds Rolling Tracking Error
+### ETF Rolling Tracking Error
 
 ![Tracking Error](assets/rolling_tracking_error.png)
 
